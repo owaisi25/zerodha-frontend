@@ -11,3 +11,27 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.nav-link{
+  margin-left: 40px;
+}
+.footer a {
+  text-decoration: none;
+  color: #555;
+}
+.footer a:hover {
+  color: #0056b3;
+}
+.footer h6 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+#supporthero{
+  background-color: blueviolet;
+
+}
+
+#supportwrapper{
+  display: flex;
+ justify-content: space-between;
+ margin: 0, 150px;
+}
